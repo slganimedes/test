@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grammar Builder | Practice Tenses & Structures</title>
+    <meta name="description"
+        content="Interactive grammar practice tool for students to build sentences using verbs, tenses, and grammar structures.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">📝</span>
+                <h1>Grammar Builder</h1>
+            </div>
+            <p class="subtitle">Select one option from each column to build your sentence</p>
+        </header>
+
+        <!-- Result Section -->
+        <section class="result-section">
+            <div class="result-header">
+                <span class="result-icon">✨</span>
+                <h3>Generated Sentence</h3>
+            </div>
+            <div class="result-box" id="result-box">
+                <p class="placeholder-text">Select options from all three columns to generate your sentence...</p>
+            </div>
+            <div class="selections-summary" id="selections-summary">
+                <div class="selection-tag" id="verb-tag">
+                    <span class="tag-label">Verb:</span>
+                    <span class="tag-value">Not selected</span>
+                </div>
+                <div class="selection-tag" id="tense-tag">
+                    <span class="tag-label">Tense:</span>
+                    <span class="tag-value">Not selected</span>
+                </div>
+                <div class="selection-tag" id="structure-tag">
+                    <span class="tag-label">Structure:</span>
+                    <span class="tag-value">Not selected</span>
+                </div>
+            </div>
+            <button class="reset-btn" id="reset-btn">
+                <span>🔄</span> Reset All
+            </button>
+        </section>
+
+        <main class="columns-container">
+            <!-- Verbs Column -->
+            <div class="column" id="verbs-column">
+                <div class="column-header">
+                    <span class="column-icon">🔤</span>
+                    <h2>Verb</h2>
+                    <button class="random-btn" data-target="verbs-list">🎲 Random</button>
+                </div>
+                <div class="options-list" id="verbs-list">
+                    <button class="option-btn" data-value="be" data-base="be">Be</button>
+                    <button class="option-btn" data-value="have" data-base="have">Have</button>
+                    <button class="option-btn" data-value="go" data-base="go">Go</button>
+                    <button class="option-btn" data-value="play" data-base="play">Play</button>
+                    <button class="option-btn" data-value="study" data-base="study">Study</button>
+                    <button class="option-btn" data-value="eat" data-base="eat">Eat</button>
+                    <button class="option-btn" data-value="read" data-base="read">Read</button>
+                    <button class="option-btn" data-value="write" data-base="write">Write</button>
+                    <button class="option-btn" data-value="work" data-base="work">Work</button>
+                    <button class="option-btn" data-value="sleep" data-base="sleep">Sleep</button>
+                </div>
+            </div>
+
+            <!-- Tense Column -->
+            <div class="column" id="tense-column">
+                <div class="column-header">
+                    <span class="column-icon">⏰</span>
+                    <h2>Tense</h2>
+                    <button class="random-btn" data-target="tense-list">🎲 Random</button>
+                </div>
+                <div class="options-list" id="tense-list">
+                    <button class="option-btn" data-value="present-simple">Present Simple</button>
+                    <button class="option-btn" data-value="present-continuous">Present Continuous</button>
+                    <button class="option-btn" data-value="past-simple">Past Simple</button>
+                    <button class="option-btn" data-value="past-continuous">Past Continuous</button>
+                    <button class="option-btn" data-value="future-simple">Future Simple</button>
+                    <button class="option-btn" data-value="future-continuous">Future Continuous</button>
+                    <button class="option-btn" data-value="present-perfect">Present Perfect</button>
+                    <button class="option-btn" data-value="past-perfect">Past Perfect</button>
+                </div>
+            </div>
+
+            <!-- Grammar Structure Column -->
+            <div class="column" id="structure-column">
+                <div class="column-header">
+                    <span class="column-icon">📐</span>
+                    <h2>Structure</h2>
+                    <button class="random-btn" data-target="structure-list">🎲 Random</button>
+                </div>
+                <div class="options-list" id="structure-list">
+                    <button class="option-btn" data-value="affirmative">Affirmative (+)</button>
+                    <button class="option-btn" data-value="negative">Negative (−)</button>
+                    <button class="option-btn" data-value="question">Question (?)</button>
+                    <button class="option-btn" data-value="negative-question">Negative Question (?−)</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
